@@ -17,7 +17,7 @@ texto.innerHTML = "";
 // Adiciona um parágrafo mostrando a raiz quadrada do número
 // ** significa potência
 // 0.5 é a mesma coisa que raiz quadrada
-texto.innerHTML += `<p>Raiz quadrada: ${numero ** 0.5}.</p>`;
+texto.innerHTML += `<p>Raiz quadrada: ${(numero ** 0.5).toFixed(2)}.</p>`;
 
 // Verifica se o número é inteiro
 // Number.isInteger() retorna true ou false
